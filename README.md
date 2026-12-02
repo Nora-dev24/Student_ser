@@ -197,12 +197,13 @@ flutter run
 
 ---
 
-## 👩‍💻 My Role
+## 👩‍💻 My Role & Contributions
 
-**Mobile App Front-End & UI** (`Uni_App/student_portal`):
-- Designed and implemented responsive Flutter mobile screens and reusable UI components.
-- Built clean, user-friendly interfaces supporting Arabic / English localization and theme consistency.
-- Integrated mobile UI flows with Laravel REST API services and state management.
+**Mobile App Front-End & UI (`student_portal`)**
+
+- **Authentication & Settings UI:** Built the login, password recovery/change, and settings screens with form validation, profile photo updates, and real-time Arabic/English (`RTL`/`LTR`) & Dark/Light theme switching.
+- **Home & Interactive UX:** Developed the main dashboard and custom bottom navigation bar (`ModernBottomNavBar`) using `flutter_animate` and reusable custom widgets for a responsive, engaging experience.
+- **UI Integration & Handoff:** Unified my screens with my teammate's modules into one cohesive navigation flow and coordinated the front-end handoff with the backend team.
 
 ---
 
