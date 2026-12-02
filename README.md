@@ -3,6 +3,8 @@
 A full-stack university services platform built as a graduation project. Students manage their entire academic life from a single mobile app; university staff handle requests, payments, grades, and admissions from a Flutter Web dashboard; and a robust Laravel 12 API powers everything in between.
 
 > **Graduation project · Team of 5 · Flutter + BLoC + Laravel 12 + PostgreSQL**
+>
+> **My Role:** Mobile App Front-End & UI (`student_portal`)
 
 <p align="center">
   <img src="Uni_App/docs/screenshots/login_screen.png" alt="Student Login Screen" width="260" />
@@ -192,6 +194,15 @@ flutter run
 | [`docs/screenshots/`](Uni_App/docs/screenshots/) | Mobile student app preview screenshots |
 | [`docs/postman/`](Uni_App/docs/postman/) | Postman collection files |
 | [`grades_upload_sample.csv`](Uni_App/grades_upload_sample.csv) | Sample CSV for Excel grade import |
+
+---
+
+## 👩‍💻 My Role
+
+**Mobile App Front-End & UI** (`Uni_App/student_portal`):
+- Designed and implemented responsive Flutter mobile screens and reusable UI components.
+- Built clean, user-friendly interfaces supporting Arabic / English localization and theme consistency.
+- Integrated mobile UI flows with Laravel REST API services and state management.
 
 ---
 
